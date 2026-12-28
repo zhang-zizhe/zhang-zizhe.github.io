@@ -64,7 +64,7 @@ function GameCard({ game }) {
           <p className="mb-5 mt-4 text-sm leading-[1.7] text-muted/90">{description}</p>
           <div className="mt-auto flex items-center justify-between border-t border-line pt-3 text-sm">
             <a href={`/${slug}/`} aria-label={`Play ${title}`} className="font-semibold text-accent after:absolute after:inset-0 group-hover:text-ink">
-              [Play →]
+              [Play]
             </a>
             <a
               href={`${siteConfig.links.github}/${slug}`}
@@ -87,7 +87,7 @@ export default function BoardGamesPage() {
     <SiteFrame>
       <main className="relative mx-auto flex min-h-[calc(100svh-8.25rem)] w-full max-w-6xl flex-col justify-center px-6 pb-14 pt-8 md:px-10 md:py-14 min-[1440px]:w-[60%] min-[1440px]:max-w-[965px]">
         <Link href="/#miscellaneous" className="theme-link mb-7 self-start text-sm">
-          <span aria-hidden="true">← </span>{siteConfig.profile.name}
+          Go back
         </Link>
         <h1 className="flex items-baseline gap-3 text-3xl font-bold leading-[1.15] tracking-[-0.02em] text-ink md:text-4xl">
           <span className="code-marker" aria-hidden="true">#</span>
