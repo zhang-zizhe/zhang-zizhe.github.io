@@ -633,7 +633,7 @@ export default function HomePage() {
             className="text-[15px] leading-[1.75] text-muted/82"
           >
             CS2, Football Manager, and{' '}
-            <Link href="/board-games/" className="theme-link whitespace-nowrap underline decoration-accent/60 underline-offset-4">
+            <Link href="/board-games/" className="theme-link">
               board game
             </Link>{' '}
             enthusiast. Former varsity soccer player. Huge fan of{' '}
