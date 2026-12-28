@@ -8,7 +8,6 @@ const plexMono = IBM_Plex_Mono({ subsets: ['latin'], variable: '--font-code', we
 const spaceMono = Space_Mono({ subsets: ['latin'], variable: '--font-terminal', weight: ['400', '700'], style: ['normal', 'italic'] });
 const siteIcon = siteConfig.branding.siteIcon;
 const siteUrl = siteConfig.branding.siteUrl;
-const canonicalUrl = `${siteUrl.replace(/\/+$/, '')}/`;
 const enableGoogleVerification = siteConfig.integrations.enableGoogleVerification;
 const enableBingVerification = siteConfig.integrations.enableBingVerification;
 const googleVerification = siteConfig.integrations.googleSiteVerification;
@@ -50,7 +49,6 @@ export default function RootLayout({ children }) {
           crossOrigin="anonymous"
           referrerPolicy="no-referrer"
         />
-        <link rel="canonical" href={canonicalUrl} />
         <link rel="stylesheet" href="/vendor/icons/academicons-local.css" />
       </head>
       <body className={`${plexMono.variable} ${spaceMono.variable} antialiased`}>

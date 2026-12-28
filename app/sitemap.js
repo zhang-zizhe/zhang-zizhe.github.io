@@ -4,5 +4,9 @@ export default function sitemap() {
       url: 'https://zizhe.io',
       lastModified: new Date(),
     },
+    {
+      url: 'https://zizhe.io/board-games/',
+      lastModified: new Date(),
+    },
   ];
 }
